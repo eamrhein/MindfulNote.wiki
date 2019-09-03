@@ -40,10 +40,11 @@
   },
   errors: {
     login: ["Incorrect username/password combination"],
-    noteTitle: ["Note Title can't be blank"],
-    notebookTitle: ["Notebook Title can't be blank"],
-    noteBody:["Note Body can't be blank"],
-    notebookBody:["Notebook Body can't be blank"],
+    noteTitle: ["Note title can't be blank"],
+    notebookTitle: ["Notebook title can't be blank"],
+    noteBody:["Note body can't be blank"],
+    notebookBody:["Notebook body can't be blank"],
+    tagName:["Tag name cant be blank"],
   },
   session: { currentUserId: 25 }
 }
