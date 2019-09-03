@@ -16,6 +16,7 @@
         body: "It was the best of times...",
         authorId: 1,
         notebookID: 2,
+        tag_ids: [22, 7, 13]
       }
     },
     notebooks: {
