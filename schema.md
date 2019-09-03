@@ -47,7 +47,7 @@
 * `note_id` references `notes`
 * `tag_id` refrences `tags`
 * index on `tag_id`
-* index on `note_id
+* index on `note_id`
 ## `tags`
 | column name  	        |  data type 	|   details	                |
 |---	                |---	        |---	                        |
@@ -55,7 +55,6 @@
 |   `tag_name`	        |   string	|   not null, indexed   	|
 |   `created_at`	|   datetime	|   not null            	|
 |   `updated_at`	|   datetime	|   not null            	|
-* `note_id` references `notes`
 * index on `tag_name`
-* index on `note_id`
+
 
