@@ -8,7 +8,8 @@
 |   `session_token`	|   string	|   not null , indexed, unique 	|
 |   `created_at`	|   datetime	|   not null            	|
 |   `updated_at`	|   datetime	|   not null            	|
-
+* index on `email, unique : true`
+* index on `session_token unique: true`
 ## `notes`
 | column name  	        |  data type 	|   details	                |
 |---	                |---	        |---	                        |
@@ -19,7 +20,11 @@
 |   `notebook_id` 	|   integer	|   not null, indexed   	|
 |   `created_at`	|   datetime	|   not null            	|
 |   `updated_at`	|   datetime	|   not null            	|
-
+* `author_id` references `users`
+* `notebook_id` references `notebook`
+* index on `title`
+* index on `author_id`
+* index on `notebook_id`
 ## `notebook`
 | column name  	        |  data type 	|   details	                |
 |---	                |---	        |---	                        |
@@ -28,5 +33,8 @@
 |   `author_id` 	|   integer	|   not null, indexed   	|
 |   `created_at`	|   datetime	|   not null            	|
 |   `updated_at`	|   datetime	|   not null            	|
+* `author_id` references `users`
+* index on `title`
+* index on `author_id`
 
 
