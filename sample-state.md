@@ -31,7 +31,7 @@
       12: {
         id: 1
         tag_name: "Physics Homework"
-        note_id: 1,
+        note_ids: [1,3,88]
       }
     }
   },
