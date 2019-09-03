@@ -20,9 +20,17 @@
     },
     notebooks: {
       10: {
+        id: 1
         title: "My creative writing"
         author_id: 1,
         notebookNotes: [1, 2, 99]
+      }
+    },
+    tags: {
+      12: {
+        id: 1
+        tag_name: "Physics Homework"
+        note_id: 1,
       }
     }
   },
