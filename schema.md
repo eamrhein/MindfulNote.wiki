@@ -37,4 +37,15 @@
 * index on `title`
 * index on `author_id`
 
+## `tags`
+| column name  	        |  data type 	|   details	                |
+|---	                |---	        |---	                        |
+|   `id`                |  integer 	|   not null, primary key       |
+|   `tag_name`	        |   string	|   not null, indexed   	|
+|   `note_id` 	        |   integer	|   not null, indexed   	|
+|   `created_at`	|   datetime	|   not null            	|
+|   `updated_at`	|   datetime	|   not null            	|
+* `note_id` references `notes`
+* index on `tag_name`
+* index on `note_id`
 
