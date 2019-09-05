@@ -1,6 +1,6 @@
 Mindfullnote, an Evernote clone, is an application that allows users to take notes and keep them organized.
 # MVP List
-## 1. Website is hosted on Heroku.
+## 1. Website is hosted on Heroku
 ## 2. New account creation, login, and demo login.
 * Users can create an account, log in and logout.
 * Users can log in through a demo login.
@@ -15,11 +15,11 @@ Mindfullnote, an Evernote clone, is an application that allows users to take not
 * Notes auto-save as the user is typing.
 ## 5. Rich-text editing
 * Users can apply styles such and font, bold/italics and other formating to their notes and save them.
-* need another feature here.
-* another feature
+* Users can structure their notes in lists and bullets.
+* Users can include links.
 ## 6 Tags
 * Users can tag notes.
-* Users can click on tags to filter notes by tag
+* Users can click on tags to filter notes by tag.
 ## 7 Production README
 
 ### Other Possible Features
