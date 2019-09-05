@@ -5,3 +5,4 @@ Welcome to the MindfulNote wiki!
 * [Schema](schema)
 * [Sample State](sample-state)
 * [Backend Routes](backend-routes)
+* [Frontend Routes](frontend-routes)
