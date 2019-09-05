@@ -21,7 +21,7 @@
     },
     notebooks: {
       10: {
-        id: 10
+        id: 10,
         title: "My creative writing",
         author_id: 1,
         notebookNotes: [1, 2, 99]
@@ -50,7 +50,7 @@
     notebookTitle: ["Notebook title can't be blank"],
     noteBody:["Note body can't be blank"],
     notebookBody:["Notebook body can't be blank"],
-    tagName:["Tag name cant be blank"],
+    tagName:["Tag name cant be blank"]
   },
   session: { currentUserId: 25 }
 }
