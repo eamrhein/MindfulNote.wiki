@@ -4,4 +4,4 @@ Welcome to the MindfulNote wiki!
 * [MVP List](Mvp-List)
 * [Schema](schema)
 * [Sample State](sample-state)
-[Backend Routes](backend-routes)
+* [Backend Routes](backend-routes)
