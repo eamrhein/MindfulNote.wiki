@@ -5,7 +5,7 @@ Mindfullnote, an Evernote clone, is an application that allows users to take not
 * Users can create an account, log in and logout.
 * Users can log in through a demo login.
 * Users are unable to access notes and notebooks unless logged in.
-## 3. Notes (9/12/2019, 2 Days)
+## 3. ~Notes (9/12/2019, 2 Days)~
 * Logged in users can add notes to notebooks.
 * Logged in users can edit and delete notes.
 * Notes auto-save as the user is typing.
