@@ -1,6 +1,6 @@
 Welcome to the MindfulNote wiki!
 # **MindfullNote Design Documents**
-[Live App](#placeholder)
+[Live App](https://mindfullnote.herokuapp.com)
 * [MVP List](Mvp-List)
 * [Schema](schema)
 * [Sample State](sample-state)
